@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hubris</title>
+<link href="https://fonts.googleapis.com/css2?family=Black+Han+Sans&family=Nunito:wght@300;400;600&display=swap" rel="stylesheet">
+<script data-goatcounter="https://steffenhuck.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+  :root { --bg: #c8bfb0; --text: #2a2520; --rule: rgba(42,37,32,0.2); }
+  body { background: var(--bg); color: var(--text); font-family: 'Nunito', sans-serif; font-weight: 300; min-height: 100vh; }
+  .page { max-width: 860px; margin: 0 auto; padding: 80px 40px 80px; }
+  h1 { font-family: 'Black Han Sans', sans-serif; font-size: clamp(64px, 12vw, 120px); line-height: 0.9; letter-spacing: -2px; color: var(--text); margin-bottom: 16px; }
+  .subtitle { font-size: 18px; font-style: italic; opacity: 0.7; margin-bottom: 6px; }
+  .author { font-size: 18px; opacity: 0.7; margin-bottom: 60px; }
+  .author a { color: var(--text); text-decoration: none; }
+  .author a:hover { opacity: 0.5; }
+  .image-wrap { width: 100%; margin-bottom: 40px; }
+  .image-wrap img { width: 100%; display: block; border-radius: 2px; }
+  .cast-label { font-weight: 600; font-size: 11px; letter-spacing: 3px; text-transform: uppercase; opacity: 0.5; margin-bottom: 16px; }
+  .cast-list { list-style: none; margin-bottom: 60px; }
+  .cast-list li { font-size: 17px; line-height: 2; opacity: 0.85; }
+  .acts-nav { display: flex; flex-direction: column; gap: 0; }
+  .act-link { display: flex; align-items: center; justify-content: space-between; padding: 20px 0; border-top: 1px solid var(--rule); text-decoration: none; color: var(--text); transition: opacity 0.2s; }
+  .act-link:last-child { border-bottom: 1px solid var(--rule); }
+  .act-link:hover { opacity: 0.5; }
+  .act-link-title { font-family: 'Black Han Sans', sans-serif; font-size: 22px; letter-spacing: 1px; }
+  .act-link-arrow { font-size: 20px; opacity: 0.4; }
+</style>
+</head>
+<body>
+<div class="page">
+  <h1>HUBRIS</h1>
+  <p class="subtitle">A play in four acts</p>
+  <p class="author">by <a href="https://steffenhuck.github.io">Steffen Huck</a></p>
+
+  <div class="image-wrap"><img src="home.png" alt="The cast of Hubris"></div>
+
+  <p class="cast-label">Cast</p>
+  <ul class="cast-list">
+    <li>The Actor</li>
+    <li>The Director</li>
+    <li>The Impresario</li>
+    <li>The Son</li>
+    <li>The Stage Manager</li>
+    <li>A Group of Fools</li>
+    <li>The Composer</li>
+  </ul>
+
+  <nav class="acts-nav">
+    <a href="act1.html" class="act-link"><span class="act-link-title">ACT ONE</span><span class="act-link-arrow">→</span></a>
+    <a href="act2.html" class="act-link"><span class="act-link-title">ACT TWO</span><span class="act-link-arrow">→</span></a>
+    <a href="act3.html" class="act-link"><span class="act-link-title">ACT THREE</span><span class="act-link-arrow">→</span></a>
+    <a href="act4.html" class="act-link"><span class="act-link-title">ACT FOUR</span><span class="act-link-arrow">→</span></a>
+  </nav>
+</div>
+</body>
+</html>
